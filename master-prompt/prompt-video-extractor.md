@@ -20,7 +20,7 @@ Pastikan isi file tersebut memuat angka eksak, rumus kurva, kode warna hex, dan 
    - Nilai eksak filter warna/pencahayaan (`brightness`, `contrast`, `saturation`, `gamma`, atau parameter *color balance*).
 7. **Audio Mixing & SFX Rules:**
    - Target normalisasi vokal (LUFS/dB), aturan penempatan SFX, dan rasio *auto-ducking* BGM (jika ada).
-
+8. Hasil skill harus memiliki struktur seperti yang gw upload ini
 ## OUTPUT YANG DIMINTA
 1. Simpan dokumen tersebut ke dalam file **`STYLE_GUIDELINE.md`** dan berikan tautan unduhnya agar bisa saya simpan di komputer.
 2. Tampilkan juga ringkasan isi file tersebut langsung di dalam chat ini.
