@@ -1,4 +1,4 @@
-Gw pengen lo menjadikan video referensi ini sebagai acuan utama untuk editing, terutama pada bagian opening.
+Gw pengen lo menjadikan video referensi ini sebagai acuan utama untuk editing
 
 Perhatikan dan adaptasi styling yang digunakan, mulai dari **font highlight, blur effect, smooth animation, zoom in/out, Gaussian blur, text-by-text animation, hingga sound effect** yang sesuai dengan setiap transisi dan highlight.
 
