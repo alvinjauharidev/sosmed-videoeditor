@@ -10,4 +10,4 @@ Selanjutnya, nantinya ini, gambarannya akan dilakukan editing video dengan fokus
 
 **Jadikan video referensi ini sebagai standar styling editing secara keseluruhan.** Pertahankan konsistensi visual, animasi, typography, efek, dan sound design. Perbedaannya hanya pada pemilihan highlight opening dan teknik cutting sepanjang video yang menyesuaikan fokus pembicara.
 
-Buatlah ini menjadi sebuah skill
+Susunlah guideline style/skill dengan mengikuti contoh stuktur skill yang gw lampirkan
