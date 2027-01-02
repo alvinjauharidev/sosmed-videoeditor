@@ -1,115 +1,83 @@
-Edit talking-head, podcast, and interview videos in Portrait (9:16) format using the user's editorial kinetic reference style (derived strictly from the AFTER result). Features high-impact opening highlight hooks, text-by-text Gaussian blur-to-focus typography (#FFFFFF bold sans-serif), editorial typographic highlight cards (#F1F1F1 paper grid with #0C0C0C serif-italic/bold-sans and #94ACE8 blue marker highlight wipe), olive-green emphasis banners (#738D46), forest-green blueprint list canvases (#587B4F), warm orange film-burn flashes (#E48C40), smooth zoom in/out, Gaussian blur transitions, synced SFX, jump-cut silence removal with crossfades and 1.05x-1.08x speed-up, adaptive active-speaker virtual multi-cam framing (1 to 4+ speakers), frame-exact sync verification, and a strict 3-stage approval workflow. Use when the user uploads a video to edit with this editorial kinetic portrait style, requests an impactful opening hook, or asks for dynamic active-speaker framing.
+---
+name: talkinghead-elegant-editing
+description: Edit talking-head, podcast, and interview videos in Portrait (9:16) format using an editorial kinetic text-only style with no B-roll cutaways, a bottom-to-top horizontal linear gradient contrast bed (no radial vignette), word-by-word Gaussian blur-to-focus captions, inline typographic highlights, smooth zoom in/out, Gaussian blur transitions, warm orange film-burn flashes, jump-cut silence removal with 15ms-25ms crossfades and 1.05x-1.08x speed-up, adaptive active-speaker virtual multi-cam framing, and a strict 3-stage approval workflow. Use when the user uploads a talking-head, podcast, or interview video to edit in Portrait 9:16 with editorial kinetic text animation.
+---
 
-Instructions
+# Talking-Head Editorial Kinetic Editing (Portrait 9:16)
 
-Editorial Kinetic Speaker Editing (Portrait 9:16)
+Transform raw single-camera or multi-camera talking-head, podcast, and interview footage (1 solo speaker up to 4+ speakers) into a polished Portrait (9:16) video using continuous live speaker footage paired with editorial kinetic text animation only (zero B-roll or full-screen graphic card cutaways). Execute editing in 3 gated approval stages so pacing, typography, and active-speaker framing are verified before any full render.
 
-Transform raw single-camera or multi-camera talking-head, podcast, and interview footage (any speaker count: 1 solo speaker up to 4+ speakers) into an engaging, polished Portrait (9:16) video modeled strictly on the AFTER reference editing style. Execute editing in strict gated approval stages (opening hook first, short multi-cam preview second, full render only after final approval) so styling, kinetic typography, and active-speaker framing are verified before any long render.
+## When to Use
 
-When to Use
+- The user uploads raw talking-head, podcast, or interview footage and asks to edit it into Portrait (9:16) using this editorial kinetic style.
+- The user wants a high-impact opening hook pulled from the punchiest moments of a longer video, followed by adaptive active-speaker multi-cam editing.
+- The user wants continuous speaker-focused footage with kinetic text-by-text Gaussian blur-to-focus captions, bottom-to-top linear gradient contrast bed, smooth zoom in/out, and synced SFX.
 
-The user uploads raw talking-head, podcast, or interview footage (landscape or portrait, solo or multi-speaker) and asks to edit it into Portrait (9:16) using this saved editorial kinetic style.
-The user requests a high-impact opening highlight hook pulled from the most engaging, relevant, and punchy moments of a longer video.
-The user asks for dynamic active-speaker cutting and framing, kinetic text-by-text Gaussian blur-to-focus captions, editorial highlight cards, smooth zoom in/out, film-burn transitions, and synced sound design.
+## Visual and Audio Style Standard
 
-Visual and Audio Style Standard
+Maintain strict visual, typographic, motion, and sound consistency across the entire video.
 
-Maintain strict visual, typographic, motion, and sound consistency across the entire video. Adapt only the opening highlight selection and speaker-focused cutting to each new source video.
+### Output Format and Portrait Framing (9:16)
 
-Output Format and Portrait Framing (9:16)
+- Target aspect ratio: Portrait 9:16 (1080x1920, H.264, yuv420p, matching source fps, AAC stereo 48kHz). Render full-frame output only, never a BEFORE/AFTER split wrapper.
+- Vertical composition: Keep the active speaker centered with eyes in the upper-middle third (30%-40% from top), balanced headroom, and clean chest/lower-third negative space for kinetic captions.
 
-Target aspect ratio: Portrait 9:16 (standard 1080x1920, or highest clean vertical resolution derived from source). Use ONLY the clean full-frame AFTER composition: never wrap the video in a side-by-side comparison frame, external background, or "BEFORE/AFTER" label.
-Vertical composition and headroom: Keep the active speaker centered with eyes in the upper-middle third (roughly 30%-40% from the top of frame), balanced headroom, and clean chest/lower-center negative space for kinetic captions.
+### Bottom-to-Top Linear Gradient Contrast Bed (No Radial Vignette)
 
-Color Palette, Contrast, and Typography
+- Do NOT use a radial or oval vignette. Remove any default oval/circular vignette completely.
+- Apply a uniform horizontal Linear Gradient from bottom to top across all frames:
+  - Color: Solid black (#000000) at the very bottom fading smoothly to 0% opacity upward.
+  - Height: Cover only 30%-45% of screen height from the bottom (stopping cleanly behind the text/chest area, never touching the speaker's face).
+  - Opacity: 40%-60% maximum at the bottom edge so it acts as a clean contrast bed for captions rather than a solid black block.
+  - Blending Mode: Normal or Multiply so clothing texture underneath remains naturally visible.
 
-Primary dialogue caption color: Crisp white (#FFFFFF / #FDFDFC) in a clean modern grotesque/geometric sans-serif (Inter, Plus Jakarta Sans, or Helvetica Neue, Bold/SemiBold) with a subtle dark drop shadow and localized soft contrast scrim so captions stay legible over both dark and bright clothing.
-Editorial serif italic accent: Pair clean sans-serif with a refined condensed serif italic (such as Playfair Display Italic, Instrument Serif Italic, or Cormorant Garamond Italic) for contrast words, punchline tails, and blueprint list labels.
-Off-white typographic highlight card (Key Terms / Quoted Phrases): On high-impact conceptual phrases in the opening or key emphasis beats, cut briefly to a minimal light-paper grid card (#F1F1F1 background with subtle thin crosshair/grid lines), pairing dark charcoal (#0C0C0C) serif italic lead-in text with large bold sans-serif keywords. Animate a left-to-right soft periwinkle-blue text-selection highlight wipe (#94ACE8) with a vertical caret bar sweeping across the bold keyword.
-Olive-green emphasis banner (Punchlines / Negations): For sharp punchlines or strong statements, display an olive-green highlight bar (#738D46) with bold uppercase white condensed sans-serif positioned cleanly in the upper-headroom or behind-speaker depth zone, paired with a white serif italic accent word in the lower-mid frame.
-Forest-green blueprint list canvas (Enumerations / Multi-Point Concepts): When the speaker lists 2 to 4 structured concepts, roles, or examples, optionally cut to a dark forest-green blueprint grid canvas (#587B4F fading into deep dark charcoal-green #111A12 at the bottom with fine orthogonal and diagonal guide lines), revealing clean icon/badge elements sequentially with a white serif italic label below. Keep speaker footage primary across the video and reserve graphic cards strictly for peak emphasis beats.
-All-frame subtle depth vignette: Preserve natural skin tones and lighting while applying a subtle uniform depth vignette across ALL frames of the video (never only on partial clips).
-Clean single-phrase exit: Clear each completed caption phrase cleanly before the next phrase enters. Do not leave blurred, faded, or lingering ghost text from preceding lines.
-Portrait placement and anti-clipping safe margins: Position on-speaker captions cleanly in the chest-to-lower-third zone (or upper headroom for emphasis banners), NEVER covering the speaker's face or eyes. Enforce strict safe margins at 1080x1920 (horizontal >= 80px left/right, top >= 180px, bottom >= 280px) with automatic line wrapping and a pre-render pixel bounding-box audit across every clip so no word clips off-screen.
+### Continuous Speaker Footage (Zero B-Roll Cutaways)
 
-Pacing: Jump-Cut Silence, Audio Crossfade, and Subtle Speed-Up
+- Keep live speaker footage continuous throughout the entire video. Do NOT cut away to full-screen B-roll clips, off-white paper cards, or full-screen blueprint list canvases.
+- Convey emphasis strictly through kinetic text animation overlaid cleanly on the speaker frame.
 
-Jump-cut silence removal: Automatically detect and trim dead-air pauses (pauses >= 0.30s roughly 20 dB below the clip's 90th-percentile speech RMS, preserving a ~0.08s natural breathing margin on each side so consonants are never clipped) for tight retention.
-Smooth audio crossfade: Pair every silence jump-cut and every clip cut with a smooth 15ms-25ms audio crossfade so edits are seamless with zero clicks or pops.
-Subtle speed-up (1.05x-1.08x): Apply a pitch-preserving subtle speed-up (1.05x to 1.08x, default 1.06x via atempo on audio and frame-exact video remapping), remapping all word-level caption timestamps and SFX cues onto the sped-up timeline so lip-sync, captions, and sound effects stay frame-accurate.
+### Typography, Inline Highlights, and Safe Margins
 
-Adaptive Virtual Multi-Camera System (Flexible for 1 to 4+ Speakers in 9:16)
+- Primary dialogue captions: Crisp white (#FFFFFF / #FDFDFC) in a clean modern sans-serif (Inter Bold/SemiBold) with a subtle dark drop shadow over the linear gradient contrast bed.
+- Editorial serif italic accent: Pair bold sans-serif with refined serif italic (Cormorant Garamond Italic/Bold Italic or Playfair Display Italic) for contrast words, punchlines, and enumerated key terms.
+- Inline periwinkle-blue highlight wipe (#94ACE8): On key conceptual words, animate a left-to-right #94ACE8 highlight wipe with a thin vertical caret behind dark charcoal (#0C0C0C) bold text directly inside the caption line without leaving the speaker frame.
+- Inline olive-green emphasis banner (#738D46): For sharp punchlines, display a clean #738D46 highlight bar with bold uppercase white condensed sans-serif (Bebas Neue) positioned cleanly in the chest/lower-third zone (never over the speaker's face or eyes), optionally paired with a white serif italic accent line directly underneath.
+- Clean single-phrase exit: Clear each completed caption phrase completely before the next phrase enters. Never leave lingering ghost or blurred text from previous lines.
+- Portrait safe margins and pre-render audit: Enforce strict safe margins at 1080x1920 (horizontal >= 80px left/right, top >= 180px, bottom >= 280px) with automatic line wrapping and a pre-render pixel bounding-box audit confirming zero clipping and zero face overlap.
 
-Simulate a dynamic, professional multi-camera shoot using ONLY the original footage via vertical digital cropping, reframing, split-screen compositing, and smooth sub-pixel zoom transitions. Never distort facial proportions, generate artificial speakers, or break lip-sync.
+### Pacing: Jump-Cut Silence, Crossfades, and Subtle Speed-Up
 
-Dynamically scale the virtual camera pool to the detected speaker count:
+- Jump-cut silence removal: Trim dead-air pauses >= 0.30s (~20 dB below 90th-percentile speech RMS), preserving ~0.08s breathing margin on each side so consonants are never clipped.
+- Smooth audio crossfade: Pair every jump-cut and clip boundary with a 15ms-25ms cosine/equal-power audio crossfade so edits have zero clicks or pops.
+- Subtle speed-up: Apply pitch-preserving 1.05x-1.08x speed-up (default 1.06x via ffmpeg atempo) and remap all word timestamps and SFX cues onto the sped-up timeline.
 
-1 Speaker (Solo Talking-Head): Alternate smoothly across 3 to 4 progressive framing tiers (Medium-Wide upper torso, Medium chest-up, Close-Up face and shoulders, and Tight Close-Up on punchlines) paired with subtle push-ins to sustain rhythm.
-2 Speakers: Alternate cleanly between Active-Speaker Solo Shots (Medium, Close-Up, Tight Close-Up) and a 2-Person Vertical Split-Screen (top/bottom 50/50 stack) or wide establishing crop for banter, laughter, reactions, and topic resets.
-3 Speakers: Combine Active-Speaker Solo Shots with a Dynamic 2-Person Split-Screen (active speaker + primary reactor) and a 3-Way Vertical Layout during group reactions or crosstalk.
-4+ Speakers: Combine Active-Speaker Solo Shots with an Active+Reactor 2-Person Split, a 2x2 Vertical Grid, or a smartly reframed wide group shot, always prioritizing the active speaker or strongest reaction.
+### Adaptive Virtual Multi-Camera System (1 to 4+ Speakers in 9:16)
 
-Core virtual shot types and cutting rules:
+- 1 Speaker: Alternate across 3 to 4 progressive framing tiers (Medium-Wide upper torso, Medium chest-up, Close-Up face/shoulders, Tight Close-Up on punchlines) with smooth push-ins.
+- 2 Speakers: Alternate between Active-Speaker Solo Shots and 2-Person Vertical Split-Screen (50/50 stack) or establishing crop for reactions and banter.
+- 3+ Speakers: Combine Active-Speaker Solo Shots with Active+Reactor 2-Person Split or multi-panel vertical grid during group reactions.
+- Sharpness and cutting rules: Use INTER_LANCZOS4 sub-pixel affine resampling with safe digital zoom ceilings (<= 1.30x on 960p/1080p landscape sources) and avoid sub-1.5s flicker cuts during normal dialogue.
 
-Group / Split / Establishing View: Establishes context, reactions, overlapping dialogue, laughter, and topic resets (widest upper-body anchor shot for solo speakers).
-Medium Shot: Reframes onto the active speaker's upper body and hand gestures in 9:16 for natural conversational pacing.
-Close-Up Shot: Reframes onto the active speaker's face and shoulders during engaged explanations or stories.
-Tight Close-Up Shot: Tighter facial crop reserved for punchlines, emotional peaks, and strong takeaways.
-Cutting and sharpness rules: Switch angles based on active speaker turns, vocal emphasis, facial expressions, and conversational beats. Avoid sub-1.5s flicker cuts during normal dialogue. Cap digital crop magnification safely using INTER_LANCZOS4 sub-pixel resampling so close-ups and split panels remain sharp without pixelation.
+### Animation, Transitions, and Sound Design
 
-Animation, Blur, and Camera Motion
+- Text-by-text Gaussian blur-to-focus reveal: Sync each incoming word to vocal cadence with a fast Gaussian blur-to-sharp ramp (sigma 6-10px down to 0px), opacity fade (0% to 100%), and micro-slide (0.10s-0.18s).
+- Gaussian blur cut transitions: Bridge fast opening cuts with a short Gaussian blur ramp (0.12s-0.20s, peaking at sigma 10-16px).
+- Warm orange film-burn flash (#E48C40): Use sparingly (0.25s-0.35s) on major thematic pivots in the opening hook.
+- Smooth zoom in/out: Apply eased continuous push-ins (1.00x to 1.08x-1.12x) and ease-in-out punch-ins (0.25s-0.45s) on emphasis beats.
+- Audio mix: Normalize dialogue to -16 LUFS. Mix soft low-mid whooshes (-15 dB to -18 dB) on blur cuts, crisp marker-swipe/pop SFX (-16 dB to -20 dB) on inline highlights and banners, and warm analog shimmer (-15 dB) on film-burn flashes. Keep dialogue + SFX clean with no BGM by default unless requested.
 
-Text-by-text Gaussian blur-to-focus reveal: Sync every word tightly to vocal cadence on the post-jump-cut, sped-up timeline. Reveal each incoming word with a fast Gaussian blur-to-sharp ramp (sigma 6-12px down to 0px), opacity fade (0% to 100%), and micro-slide/scale settle (0.10s-0.18s).
-Gaussian blur cut transitions: Bridge fast opening cuts, graphic card entries, and blueprint list item transitions with a short Gaussian blur ramp (0.12s-0.20s, peaking at sigma 8-18px) for a smooth lens focus-pull feel.
-Warm orange film-burn / light-leak flash (#E48C40): Use sparingly (0.25s-0.35s warm analog orange-amber flash) on major punchline pivots or thematic shifts in the opening hook.
-Smooth zoom in/out: Apply subtle continuous push-ins (1.00x to 1.08x-1.12x) during build-ups and smooth ease-in-out punch-ins/outs (0.25s-0.45s) on emphasis beats using INTER_LANCZOS4 sub-pixel interpolation.
-Clean natural ending: End the opening hook cleanly right on the final spoken punchline or curiosity hook. Do not append an ending blackscreen or title card unless requested.
+## Staged Editing and Approval Workflow
 
-Sound Design and Audio Mix
+NEVER render the full video before explicit user approval on Stage 1 and Stage 2.
 
-Vocal clarity and loudness: Normalize dialogue to approximately -16 LUFS with 15ms-25ms crossfades across all jump-cuts and edits. When the user provides a separate clean external audio file, use it as the primary audio track for both the opening and main body without aggressive noise reduction (afftdn). Apply gentle noise reduction only on noisy camera-mic audio.
-Transition whooshes: Pair Gaussian blur cuts, zoom punch-ins, and graphic card entries with soft low-mid whoosh/swish SFX (-14 dB to -18 dB).
-Highlight and typography SFX: Trigger crisp subtle click, marker-swipe, or soft pop/tick SFX (-16 dB to -20 dB) synced exactly to #94ACE8 blue highlight wipes, #738D46 emphasis banner hits, and blueprint grid icon reveals.
-Film-burn flash SFX: Pair #E48C40 warm light-leak flashes with a soft analog shimmer/whoosh (-15 dB).
-Background music (optional): Keep dialogue + SFX clean by default for long-form edits. If the user asks for upbeat/rhythmic background music (as in short-form social reels), mix a subtle ducked bed (-24 dB to -28 dB) so dialogue always stays dominant and crystal clear.
+1. **Stage 1: Opening Hook (Portrait 9:16)**: Inspect specs with ffprobe, transcribe with word-level timestamps, select 3 to 6 punchiest moments (scaled proportionally for shorter sources), apply jump-cuts + crossfades + 1.06x speed-up + bottom-to-top linear gradient + continuous kinetic text animation (no B-roll) + synced SFX, audit safe margins, visually inspect QC frames, and present ONLY the opening hook for review.
+2. **Stage 2: Short Multi-Cam Preview (15-30s)**: After Stage 1 approval, render a representative 15-30s segment showcasing adaptive 9:16 active-speaker framing, bottom-to-top linear gradient, smooth zoom, and pacing. Present ONLY this preview for review.
+3. **Stage 3: Full Video Render (Gated)**: After Stage 2 approval, render the full edited video, run an ffprobe frame-exact audit (`actual_nb_frames == expected_nb_frames`) on all chunks before concatenation, merge seamlessly with the approved opening hook, inspect at least 4 QC frames, and deliver the final Portrait 9:16 MP4.
 
-Staged Editing and Approval Workflow
+## Gotchas
 
-NEVER render the full-length video before the user explicitly approves both the opening hook and the virtual multi-cam preview. Always execute in these 3 gated stages:
-
-Stage 1: Analyze Footage and Build the Opening Hook (~30-60 Seconds, Portrait 9:16)
-
-Inspect technical specs with ffprobe (resolution, fps, aspect ratio, audio channels, duration) and detect speaker count and frame positions.
-Transcribe with word-level timestamps, map speaker turns (diarization / active-speaker timestamps), and define adaptive 9:16 portrait crop/split coordinates.
-Select 3 to 6 of the most interesting, impactful, relatable, and relevant moments from the source video to hook viewers immediately (totaling roughly 30 to 60 seconds after silence removal and 1.05x-1.08x speed-up, scaled proportionally for shorter sources).
-Sequence the moments to build tension and curiosity, ending cleanly on a strong punchline or hook.
-Apply jump-cut silence removal with 15ms-25ms audio crossfades and 1.05x-1.08x speed-up, remapping all word timestamps and SFX cues accurately.
-Run a pre-render bounding-box audit confirming every caption line fits inside portrait 9:16 safe margins (>= 80px left/right, >= 180px top, >= 280px bottom at 1080x1920) with zero clipping or face overlap.
-Apply the full editorial kinetic visual style: text-by-text Gaussian blur-to-focus captions (#FFFFFF), strategic #F1F1F1/#94ACE8 highlight card, #738D46 emphasis banner, #587B4F blueprint list canvas (where the script fits), all-frame subtle depth vignette, smooth zoom in/out, Gaussian blur transitions, #E48C40 film-burn flash on major shift, and synced SFX + normalized dialogue (-16 LUFS).
-Export and present ONLY this opening hook for user review. Revise until the user explicitly approves.
-
-Stage 2: Short Adaptive Portrait Virtual Multi-Cam Preview (Before Full Render)
-
-Only after Stage 1 is approved, select a representative 15 to 30 second segment from the main video showcasing the detected speaker setup.
-Apply jump-cut silence removal with crossfades, 1.05x-1.08x speed-up, all-frame subtle depth vignette, and adaptive 9:16 active-speaker virtual multi-cam framing (Group/Split, Medium, Close-Up, Tight Close-Up, smooth dynamic zoom) cutting cleanly with speaker turns and expressions.
-Export and present ONLY this short preview clip so the user can verify 9:16 framing, active-speaker focus, split layout (if applicable), sharpness, and cut pacing.
-Incorporate any feedback and re-render the short preview until the user gives explicit approval.
-
-Stage 3: Final Full Video Render (Gated)
-
-Proceed ONLY after explicit final approval on both Stage 1 and Stage 2.
-Edit the full video body in Portrait 9:16 using the approved active-speaker virtual multi-cam rules, jump-cut silence + crossfades + 1.05x-1.08x pacing, all-frame subtle depth vignette, consistent typography/SFX accents where appropriate, and clean normalized dialogue (-16 LUFS).
-Mandatory Frame-Exact Sync Guard (for chunked/parallel renders): Before concatenating rendered chunks, run an ffprobe audit verifying EVERY chunk satisfies actual_nb_frames == expected_nb_frames (never rely only on file size or non-empty duration). Re-render any mismatched chunk immediately so concatenated frame count matches audio to the frame with zero A/V drift.
-Merge the approved opening hook seamlessly with the edited main video into a single consistent final Portrait 9:16 MP4 (1080x1920, H.264, yuv420p, matching source fps/timescale, AAC stereo 48kHz).
-Extract and visually inspect at least 4 verification frames (opening hook kinetic captions, highlight card/banner, and main-body active-speaker framing) and verify start/mid/end audio-video duration match before presenting the final file.
-
-Gotchas
-
-Never include the reference video's outer showcase wrapper ("BEFORE/AFTER" labels, sky/grass background, or side-by-side split); always render full-frame 9:16 modeled strictly on the AFTER result.
-Never jump straight to rendering the full video; always gate execution behind Stage 1 (opening hook approval) and Stage 2 (short active-speaker multi-cam preview approval).
-Never leave lingering blurred/ghost text from previous caption lines once a new phrase enters.
-Always apply the subtle depth vignette uniformly across ALL frames, and always pair jump-cuts with 15ms-25ms audio crossfades and remapped post-speed-up timestamps so captions and SFX never drift.
-Never place kinetic captions over a speaker's face or allow text to clip past 9:16 safe margins (>= 80px left/right, >= 180px top, >= 280px bottom at 1080x1920); always audit pixel bounding boxes before rendering.
-Never assume a cached parallel-render chunk is complete from file size alone; always verify exact nb_frames on every chunk before concatenation to prevent A/V sync drift.
-Never over-crop distant speakers into pixelated close-ups when converting landscape footage to 9:16; respect safe digital zoom ceilings with INTER_LANCZOS4 sub-pixel resampling.
-Avoid linear un-eased zooms and sub-1.5s flicker cuts during normal dialogue; hold each virtual camera angle cleanly until a natural conversational beat or speaker change.
+- Never add B-roll cutaways or full-screen graphic cards; keep speaker footage continuous with text animation only.
+- Never use a radial/oval vignette; always use the bottom-to-top horizontal linear gradient (30%-45% height, 40%-60% max opacity, Normal/Multiply).
+- Never let captions or banners cover the speaker's face or clip past safe margins (>= 80px L/R, >= 180px top, >= 280px bottom).
+- Never use unguarded `np.sin(math.pi * t) ** p` in float32 SFX envelopes (clamp with `np.maximum(0.0, ...)` to prevent NaN audio).
+- Always verify exact frame count and audio-video duration parity via ffprobe before delivering.
